@@ -2,6 +2,9 @@
 <meta charset="UTF-8">
 <script>
   // NOMES DOS INTEGRANTES DA EQUIPE:
+  // CAIO LUIZ FERREIRA HOEPFNER
+  // JOÃO HENRIQUE BORGES BATISTA
+  // BRUNO FUCKNER OLIVEIRA
   
   /* PROBLEMA 2:
   Considere a seguinte situação: a população de um determinado tipo de bactéria quadruplica de tamanho a cada 3 dias.
@@ -11,14 +14,31 @@
   de uma colônia inicialmente com 47 bactérias.
 */
 
+// Entrada
+
+const nBacterias = Number(prompt("Quantas bactérias tem a colonia?"))
+const dias = Number(prompt("Quantos dias se passaram? (2 meses = 60)."))
 
 // Função
-
+function colonia(n, t) {
+  let bacterias = n
+  for(let i = 0; i < t; i++) {
+    if(i % 3 == 0) {
+      bacterias = bacterias * 4
+      console.log(bacterias)
+    }
+  }
+  return bacterias
+} 
 
 // Aplicação
 
+const resultado = colonia(nBacterias, dias)
+
 
 // Mostra resultado
+
+alert(`No final a colônia de ${nBacterias} bactérias após ${dias} dias aumentou os seus números para: ${resultado} bactérias`)
 
 
 </script>

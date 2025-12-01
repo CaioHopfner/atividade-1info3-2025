@@ -2,7 +2,9 @@
 <meta charset="UTF-8">
 <script>
   // NOMES DOS INTEGRANTES DA EQUIPE:
-
+  // CAIO LUIZ FERREIRA HOEPFNER
+  // BRUNO FUCKNER OLIVEIRA
+  // JOÃO HENRIQUE BORGES BATISTA
   
   /* PROBLEMA 1: Programe as seguintes funções:
 
@@ -10,7 +12,7 @@ f(x) = -3x^2 + 4x + 1
 
 e
 
-g(x) = 3x^2 - 8x, se x <= 1,
+g(x) = 3x^2 - 8x, se x <= 1, 
 
 g(x) = -7x + 2, se x > 1.
 
@@ -20,16 +22,36 @@ OBSERVAÇÃO: Caso não esteja entendendo a descrição das funções acima (sob
 dê uma olhada no arquivo "atividade_programacao-1info3.pdf" para maior clareza.
 
 */
+// Entrada
 
+const fNumber = Number(prompt("Digite um número para a função F."))
+const gNumber = Number(prompt("Digite um número para a função G."))
 
 // Função
+function f(x) {
+  return (-3*x)**2 + (4*x) + 1
+}
 
+function g(x) {
+  if(x <= 1) {
+    return (3*x)**2 - (8*x)
+  } else {
+    return (-7*x) + 2
+  }
+}
 
 // Aplicação
 
-
+const aplicacaoF = f(fNumber)
+const aplicacaoG = g(gNumber)
 
 // Mostra resultado
 
+alert(`A função f(x) = -3x^2 + 4x + 1 considerando f = ${fNumber} é: ${aplicacaoF}.`)
+if(gNumber <= 1) {
+  alert(`A função g(x) = 3x^2 - 8x, considerando g = ${gNumber} é: ${aplicacaoG}.`)
+} else {
+  alert(`A função g(x) = -7x + 2, considerando g = ${gNumber} é: ${aplicacaoG}`)
+}
   
 </script>
